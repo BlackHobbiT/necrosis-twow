@@ -157,6 +157,7 @@ NECROSIS_ITEM = {
 	["Healthstone"] = "Healthstone",
 	["Spellstone"] = "Spellstone",
 	["Firestone"] = "Firestone",
+	["Felstone"] = "Felstone",
 	["Offhand"] = "Held In Off-hand",
 	["Twohand"] = "Two-Hand",
 	["InfernalStone"] = "Infernal Stone",
@@ -183,7 +184,8 @@ NECROSIS_CREATE = {
 	[1] = "Create Soulstone",
 	[2] = "Create Healthstone",
 	[3] = "Create Spellstone",
-	[4] = "Create Firestone"
+	[4] = "Create Firestone",
+	[5] = "Create Felstone"
 };
 
 NECROSIS_PET_LOCAL_NAME = {

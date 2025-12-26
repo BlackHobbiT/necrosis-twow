@@ -157,6 +157,7 @@ NECROSIS_ITEM = {
 	["Healthstone"] = "Gesundheitsstein",
 	["Spellstone"] = "Zauberstein",
 	["Firestone"] = "Feuerstein",
+	["Felstone"] = "Teufelsstein",
 	["Offhand"] = "Schildhand",
 	["Twohand"] = "Zweihand",
 	["InfernalStone"] = "H\195\182llenstein",
@@ -183,7 +184,8 @@ NECROSIS_CREATE = {
 	[1] = "Seelenstein herstellen",
 	[2] = "Gesundheitsstein herstellen",
 	[3] = "Zauberstein herstellen",
-	[4] = "Feuerstein herstellen"
+	[4] = "Feuerstein herstellen",
+	[5] = "Teufelsstein herstellen"
 };
 
 NECROSIS_PET_LOCAL_NAME = {

@@ -45,6 +45,7 @@ function Necrosis_Localization_Dialog_Fr()
 			["Healthstone"] = "Pierre de soins : ",
 			["Spellstone"] = "Pierre de sort : ",
 			["Firestone"] = "Pierre de feu : ",
+			["Felstone"] = "Pierre gangrenée : ",
 			["CurrentDemon"] = "Demon : ",
 			["EnslavedDemon"] = "Demon : Asservi",
 			["NoCurrentDemon"] = "Demon : Aucun",
@@ -63,6 +64,10 @@ function Necrosis_Localization_Dialog_Fr()
 		},
 		["Firestone"] = {
 			Label = "|c00FF4444Pierre de feu|r",
+			Text = {"Cr\195\169ation","En inventaire","Tenue en main"}
+		},
+		["Felstone"] = {
+			Label = "|c00FF4444Pierre gangren\195\169e|r",
 			Text = {"Cr\195\169ation","En inventaire","Tenue en main"}
 		},
 		["SpellTimer"] = {
@@ -191,6 +196,7 @@ function Necrosis_Localization_Dialog_Fr()
 			["DemoniacStoneNotPresent"] = "Pas de pierre d\195\169moniaque pour l'invocation",
 			["NoRiding"] = "Vous n'avez pas de monture \192\160 invoquer !",
 			["NoFireStoneSpell"] = "Vous n'avez pas de sort Cr\195\169ation de Pierre de feu",
+			["NoFelStoneSpell"] = "Vous n'avez pas de sort Cr\195\169ation de Pierre gangren\195\169e",
 			["NoSpellStoneSpell"] = "Vous n'avez pas de sort Cr\195\169ation de Pierre de sort",
 			["NoHealthStoneSpell"] = "Vous n'avez pas de sort Cr\195\169ation de Pierre de soins",
 			["NoSoulStoneSpell"] = "Vous n'avez pas de sort Cr\195\169ation de Pierre d'\195\162me",
@@ -284,6 +290,7 @@ function Necrosis_Localization_Dialog_Fr()
 		["Skin"] = "Skin de la pierre Necrosis",
 		["Show"] = {
 			["Firestone"] = "Afficher le bouton des Pierres de feu",
+			["Felstone"] = "Afficher le bouton des Pierres gangrenées",
 			["Spellstone"] = "Afficher le bouton des Pierres de sort",
 			["Healthstone"] = "Afficher le bouton des Pierres de soin",
 			["Soulstone"] = "Afficher le bouton des Pierres d'\195\162me",
