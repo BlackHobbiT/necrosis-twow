@@ -2334,29 +2334,57 @@ function Necrosis_UseItem(type,button)
 		end
 	-- Meme chose pour la pierre de feu
 	elseif (type == "Firestone") then
+		Necrosis_UpdateIcons();
+		-- Si le mode = 2 (une pierre dans l'inventaire)
+		-- alors on l'utilise sur le joueur
+		if (FirestoneMode == 2) then
+			-- Toujours cibler le joueur (contrairement ? Soulstone qui peut cibler d'autres joueurs)
+			TargetUnit("player");
+			UseContainerItem(FirestoneLocation[1], FirestoneLocation[2]);
+			-- Remettre ? jour l'affichage des boutons
+			Necrosis_UpdateIcons();
 		-- Si la pierre n'existe pas, elle est cr??e
-		if (FirestoneMode == 1) then
+		elseif (FirestoneMode == 1) then
 			if StoneIDInSpellTable[4] ~= 0 then
 				CastSpell(NECROSIS_SPELL_TABLE[StoneIDInSpellTable[4]].ID, "spell");
 			else
 				Necrosis_Msg(NECROSIS_MESSAGE.Error.NoFireStoneSpell, "USER");
 			end
-		-- Si la pierre existe, un clic droit l'?quipe / la d?s?quiper
-		elseif button ~= "LeftButton" then
-			Necrosis_SwitchOffHand(type);
+		-- Mode 3 (pierre utilis?e/buff actif) : ne rien faire ou r?appliquer si disponible
+		elseif (FirestoneMode == 3) then
+			-- Si une pierre est disponible en inventaire, l'utiliser
+			if FirestoneOnHand then
+				TargetUnit("player");
+				UseContainerItem(FirestoneLocation[1], FirestoneLocation[2]);
+				Necrosis_UpdateIcons();
+			end
 		end
 	-- Meme chose pour la pierre gangren?e
 	elseif (type == "Felstone") then
+		Necrosis_UpdateIcons();
+		-- Si le mode = 2 (une pierre dans l'inventaire)
+		-- alors on l'utilise sur le joueur
+		if (FelstoneMode == 2) then
+			-- Toujours cibler le joueur (contrairement ? Soulstone qui peut cibler d'autres joueurs)
+			TargetUnit("player");
+			UseContainerItem(FelstoneLocation[1], FelstoneLocation[2]);
+			-- Remettre ? jour l'affichage des boutons
+			Necrosis_UpdateIcons();
 		-- Si la pierre n'existe pas, elle est cr??e
-		if (FelstoneMode == 1) then
+		elseif (FelstoneMode == 1) then
 			if StoneIDInSpellTable[5] ~= 0 then
 				CastSpell(NECROSIS_SPELL_TABLE[StoneIDInSpellTable[5]].ID, "spell");
 			else
 				Necrosis_Msg(NECROSIS_MESSAGE.Error.NoFelStoneSpell, "USER");
 			end
-		-- Si la pierre existe, un clic droit l'?quipe / la d?s?quiper
-		elseif button ~= "LeftButton" then
-			Necrosis_SwitchOffHand(type);
+		-- Mode 3 (pierre utilis?e/buff actif) : ne rien faire ou r?appliquer si disponible
+		elseif (FelstoneMode == 3) then
+			-- Si une pierre est disponible en inventaire, l'utiliser
+			if FelstoneOnHand then
+				TargetUnit("player");
+				UseContainerItem(FelstoneLocation[1], FelstoneLocation[2]);
+				Necrosis_UpdateIcons();
+			end
 		end
 	-- Si on clic sur le bouton de monture
 	elseif (type == "Mount") then
