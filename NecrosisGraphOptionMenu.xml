@@ -234,6 +234,7 @@
 							NecrosisConfig.NecrosisLockServ = false;
 							Necrosis_ClearAllPoints();
 							NecrosisFirestoneButton:SetPoint("CENTER", "UIParent", "CENTER", -121,-100);
+							NecrosisFelstoneButton:SetPoint("CENTER", "UIParent", "CENTER", -87,-100);
 							NecrosisSpellstoneButton:SetPoint("CENTER", "UIParent", "CENTER", -87,-100);
 							NecrosisHealthstoneButton:SetPoint("CENTER", "UIParent", "CENTER", -53,-100);
 							NecrosisSoulstoneButton:SetPoint("CENTER", "UIParent", "CENTER", -17,-100);

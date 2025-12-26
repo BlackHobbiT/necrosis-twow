@@ -45,6 +45,7 @@ function Necrosis_Localization_Dialog_De()
 			["Healthstone"] = "Gesundheitsstein : ",
 			["Spellstone"] = "Zauberstein: ",
 			["Firestone"] = "Feuerstein : ",
+			["Felstone"] = "Teufelsstein : ",
 			["CurrentDemon"] = "D\195\164mon : ",
 			["EnslavedDemon"] = "D\195\164mon : Versklavter",
 			["NoCurrentDemon"] = "D\195\164mon : Keiner",
@@ -63,6 +64,10 @@ function Necrosis_Localization_Dialog_De()
 		},
 		["Firestone"] = {
 			Label = "|c00FF4444Feuerstein|r",
+			Text = {"Erstelle","Im Inventar","In der Hand gehalten"}
+		},
+		["Felstone"] = {
+			Label = "|c00FF4444Teufelsstein|r",
 			Text = {"Erstelle","Im Inventar","In der Hand gehalten"}
 		},
 		["SpellTimer"] = {
@@ -193,6 +198,7 @@ function Necrosis_Localization_Dialog_De()
 			["DemoniacStoneNotPresent"] = "Du ben\195\182tigst eine D\195\164monen-Statuette daf\195\188r !",
 			["NoRiding"] = "Du hast kein Mount zum reiten !",
 			["NoFireStoneSpell"] = "Du hast keinen Zauber um Feuersteine zu erstellen",
+			["NoFelStoneSpell"] = "Du hast keinen Zauber um Teufelssteine zu erstellen",
 			["NoSpellStoneSpell"] = "Du hast keinen Zauber um Zaubersteine zu erstellen",
 			["NoHealthStoneSpell"] = "Du hast keinen Zauber um Gesundheitssteine zu erstellen",
 			["NoSoulStoneSpell"] = "Du hast keinen Zauber um Seelensteine zu erstellen",
@@ -286,6 +292,7 @@ function Necrosis_Localization_Dialog_De()
 		["Skin"] = "Aussehen der Necrosis Sph\195\164re",
 		["Show"] = {
 			["Firestone"] = "Zeige den Feuerstein Button",
+			["Felstone"] = "Zeige den Teufelsstein Button",
 			["Spellstone"] = "Zeige den Zauberstein Button",
 			["Healthstone"] = "Zeige den Gesundheitsstein Button",
 			["Soulstone"] = "Zeige den Seelenstein Button",

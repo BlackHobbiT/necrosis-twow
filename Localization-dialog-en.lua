@@ -45,6 +45,7 @@ function Necrosis_Localization_Dialog_En()
 			["Healthstone"] = "Healthstone : ",
 			["Spellstone"] = "Spellstone : ",
 			["Firestone"] = "Firestone : ",
+			["Felstone"] = "Felstone : ",
 			["CurrentDemon"] = "Demon : ",
 			["EnslavedDemon"] = "Demon : Enslaved",
 			["NoCurrentDemon"] = "Demon : None",
@@ -63,6 +64,10 @@ function Necrosis_Localization_Dialog_En()
 		},
 		["Firestone"] = {
 			Label = "|c00FF4444Firestone|r",
+			Text = {"Create","In Inventory","Held in hand"}
+		},
+		["Felstone"] = {
+			Label = "|c00FF4444Felstone|r",
 			Text = {"Create","In Inventory","Held in hand"}
 		},
 		["SpellTimer"] = {
@@ -193,6 +198,7 @@ function Necrosis_Localization_Dialog_En()
 			["DemoniacStoneNotPresent"] = "You need a Demoniac Figurine to do that !",
 			["NoRiding"] = "You do not have any Steed to ride !",
 			["NoFireStoneSpell"] = "You do not have any Firestone creation spell",
+			["NoFelStoneSpell"] = "You do not have any Felstone creation spell",
 			["NoSpellStoneSpell"] = "You do not have any Spellstone creation spell",
 			["NoHealthStoneSpell"] = "You do not have any Healthstone creation spell",
 			["NoSoulStoneSpell"] = "You do not have any Soulstone creation spell",
@@ -286,6 +292,7 @@ function Necrosis_Localization_Dialog_En()
 		["Skin"] = "Skin of the Necrosis Sphere",
 		["Show"] = {
 			["Firestone"] = "Show Firestone button",
+			["Felstone"] = "Show Felstone button",
 			["Spellstone"] = "Show Spellstone button",
 			["Healthstone"] = "Show Healthstone button",
 			["Soulstone"] = "Show Soulstone button",
